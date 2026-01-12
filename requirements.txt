@@ -1,13 +1,31 @@
-langchain
-langchain-openai
+# Core LangChain packages
+langchain>=0.2.0,<0.3.0
+langchain-core>=0.2.0,<0.3.0
+langchain-openai>=0.1.8
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
 langchain_pinecone
-langchain[docarray]
+
+# Vector stores and embeddings
 docarray
-pydantic==1.10.8
-pytube 
-python-dotenv
-tiktoken 
-pinecone-client 
-scikit-learn
-ruff
+pinecone-client
+
+# Data processing
 pypdf
+pytube
+beautifulsoup4
+lxml
+
+# Utilities
+python-dotenv
+tiktoken
+scikit-learn
+
+# Development tools
+ruff
+jupyter
+notebook
+
+# Dependencies with compatible versions
+pydantic>=2.0.0,<3.0.0
+packaging>=23.2,<24.0
